@@ -35,7 +35,7 @@ export const GENERAL_INFO = {
   location: "Cairo, Egypt",
   email: "asem.saber.bs@gmail.com",
   phone: "+201129601354",
-  resumeUrl: "https://drive.google.com/file/d/1_fUPjfVzkYUYaJTxGVAlaYSRrtT17xtF/view?usp=sharing",
+  resumeUrl: "https://drive.google.com/file/d/15vTKcOA-5k4Ny3hLySb_ZC8q5A_PoE-U/view?usp=sharing",
   availability: "Open to opportunities",
 };
 
